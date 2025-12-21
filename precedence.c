@@ -1,10 +1,7 @@
-int printf(const char *, ...);
+#include <stdio.h>
 int main(void){
-    int expr1 = 100+2*4/2;
-    printf("%d\n", expr1);
-
-    int expr2 = 45/9*3;
-    printf("%d\n", expr2);
-
-
+    int l, b;
+    scanf("Enter length\n", &l);
+    scanf("Enter breadth\n", &b);
+    printf("The are of the rectangle is %d", l*b);
 }
